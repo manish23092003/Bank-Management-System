@@ -37,4 +37,24 @@ public class Bank {
     public boolean hasMinimumBalance(double minBalance) {
         return this.balance >= minBalance;
     }
+    boolean deposit(double amount){
+        if(amount>0){
+        balance+=amount;
+            return true;
+        }else{
+            return false;
+        }
+    }
+    boolean withdraw(double amount){
+        if (amount >0 && balance>=amount){
+            balance-=amount;
+            return true;
+        }else{
+            return false;
+        }
+    }
+    double checkBalance(){
+        return balance;
+    }
+    
 }

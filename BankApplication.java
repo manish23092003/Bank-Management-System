@@ -26,7 +26,12 @@ public class BankApplication {
             System.out.println("Minimum balance is maintained.");
         } else {
             System.out.println("Minimum balance is not maintained.");
+        }   
+        String bankname=scan.nextLine();
+
         }
+
         scan.close();
     }
+
 }
