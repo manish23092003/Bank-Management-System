@@ -16,5 +16,6 @@ class employee {
     public static void main(String[] args) {
         employ ee = new employ();
         ee.empdisplay("Rakesh", 123, "sales",20000);
+        System.out.println("new branch");
     }
 }
